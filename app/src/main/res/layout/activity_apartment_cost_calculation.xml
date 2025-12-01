@@ -7,6 +7,7 @@
     tools:context=".Activity_apartment_cost_calculation"
     android:background="@color/white">
     <ImageButton
+        android:onClick="Back"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:src="@drawable/arrow"
@@ -49,6 +50,8 @@
         android:background="@drawable/spinner_style" />
 
     <EditText
+        android:id="@+id/Met_count"
+        android:inputType="number"
         android:textSize="12dp"
         android:layout_marginTop="14dp"
         android:layout_gravity="center"
@@ -70,6 +73,7 @@
             android:layout_marginTop="33dp"
             android:onClick="LogIn"/>
         <TextView
+            android:onClick="Count"
             android:textSize="14dp"
             android:layout_marginTop="30dp"
             android:layout_gravity="center"
